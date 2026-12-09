@@ -1,5 +1,74 @@
 ## Hi there I'm Nate 👋
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=cipherwizard31&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F164697270%3Fv%3D4" alt="cipherwizard31 hero visual" />
+</p>
+
+<p align="center"><b>Natan Yidnekachew</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
+
+<p align="center"><a href="https://github.com/cipherwizard31">GitHub</a></p>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=cipherwizard31&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F164697270%3Fv%3D4" alt="cipherwizard31 projects visual" />
+</p>
+
+- [natanyidnekachew](https://github.com/cipherWizard31/natanyidnekachew) · ★ 1
+- [exam-vault-8-node](https://github.com/cipherWizard31/exam-vault-8-node) · ★ 1
+- [BlueSkills-talent](https://github.com/cipherWizard31/BlueSkills-talent) · ★ 1
+- [ny-digital](https://github.com/cipherWizard31/ny-digital) · ★ 1
+- [simple-oauth-system](https://github.com/cipherWizard31/simple-oauth-system) · ★ 1 — this is designed for practice
+- [cipherWizard31](https://github.com/cipherWizard31/cipherWizard31) · ★ 1
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=cipherwizard31&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F164697270%3Fv%3D4" alt="cipherwizard31 stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>40</b> public repositories, <b>18</b> stars, <b>280</b> contributions in the last year, a longest streak of <b>7</b> days and <b>6</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=cipherwizard31&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F164697270%3Fv%3D4" alt="cipherwizard31 stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=cipherwizard31&theme=neon" alt="cipherwizard31 contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=cipherwizard31&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F164697270%3Fv%3D4" alt="cipherwizard31 social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Natan Yidnekachew · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+
 <a href="https://app.daily.dev/natancodes"><img src="https://api.daily.dev/devcards/v2/AHLaFuqF80ihW2EaJpcIN.png?r=bxa&type=wide" width="652" alt="Natan Yidnekachew's Dev Card"/></a>
 
 ## 💫 About Me:
